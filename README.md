@@ -9,7 +9,6 @@ A greedy forward search over ECG leads, scored with an interpretable logistic re
 finds a 6-lead subset (**V6, aVL, aVR, V3, I, III**) whose AUC matches the 12-lead ECG
 (0.963 vs 0.964). A 1D-CNN benchmark is included as a deep-learning reference.
 
-![AUC vs number of leads](outputs/figures/NORM_vs_MI_fig1_auc_vs_lead_count.png)
 
 ## Key results (NORM vs MI, 10-fold patient-stratified CV)
 
