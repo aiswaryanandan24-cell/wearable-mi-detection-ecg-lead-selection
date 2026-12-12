@@ -1,0 +1,18 @@
+[
+  {
+    "experiment": "NORM_vs_MI",
+    "n_norm": 7014,
+    "n_MI": 1455,
+    "imbalance_ratio": 4.82,
+    "n_patients": 7934,
+    "n_records": 8469
+  },
+  {
+    "experiment": "NORM_vs_STTC",
+    "n_norm": 6892,
+    "n_STTC": 2547,
+    "imbalance_ratio": 2.71,
+    "n_patients": 8879,
+    "n_records": 9439
+  }
+]
