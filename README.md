@@ -29,8 +29,6 @@ All are below the greedy 6-lead set.
 - SHAP shows the model relies on T-wave amplitude, ST deviation and QRS duration, which is
   clinically coherent for MI.
 
-![ROC curves](outputs/figures/fig_roc_curves.png)
-![SHAP beeswarm](outputs/figures/shap/NORM_vs_MI_shap_beeswarm.png)
 
 ## Method in brief
 
