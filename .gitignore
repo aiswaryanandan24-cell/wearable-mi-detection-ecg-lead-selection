@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+
+# Datasets and large regenerable files
+data/
+*.zip
+outputs/*_features.csv
